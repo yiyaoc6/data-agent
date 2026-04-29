@@ -1,0 +1,34 @@
+2026-04-08 12:51:59.895 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 12:52:00.584 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 13:13:29.918 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 13:13:31.063 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 13:14:01.326 | INFO     | app.services.meta_knowledge_sevices:build:209 - 为字段信息简历向量索引
+2026-04-08 13:14:02.028 | INFO     | app.services.meta_knowledge_sevices:build:213 - 为指定的维度字段取值建立全文索引成功
+2026-04-08 13:22:36.652 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 13:22:37.630 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 13:22:59.263 | INFO     | app.services.meta_knowledge_sevices:build:209 - 为字段信息简历向量索引
+2026-04-08 13:22:59.854 | INFO     | app.services.meta_knowledge_sevices:build:213 - 为指定的维度字段取值建立全文索引成功
+2026-04-08 13:22:59.880 | INFO     | app.services.meta_knowledge_sevices:build:219 - 保存指标信息到数据库成功
+2026-04-08 13:34:03.538 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 13:34:04.455 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 13:34:23.015 | INFO     | app.services.meta_knowledge_sevices:build:209 - 为字段信息简历向量索引
+2026-04-08 13:34:23.499 | INFO     | app.services.meta_knowledge_sevices:build:213 - 为指定的维度字段取值建立全文索引成功
+2026-04-08 13:34:23.521 | INFO     | app.services.meta_knowledge_sevices:build:219 - 保存指标信息到数据库成功
+2026-04-08 14:13:34.285 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 14:13:35.248 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 14:13:52.516 | INFO     | app.services.meta_knowledge_sevices:build:209 - 为字段信息简历向量索引
+2026-04-08 14:13:53.022 | INFO     | app.services.meta_knowledge_sevices:build:213 - 为指定的维度字段取值建立全文索引成功
+2026-04-08 14:13:53.051 | INFO     | app.services.meta_knowledge_sevices:build:219 - 保存指标信息到数据库成功
+2026-04-08 14:13:54.832 | INFO     | app.services.meta_knowledge_sevices:build:223 - 为指标信息建立向量索引成功
+2026-04-08 18:47:09.885 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['销售', '查询', '请查询2024年的销售数据', '数据']
+2026-04-08 18:55:04.771 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['销售', '查询', '请查询2024年的销售数据', '数据']
+2026-04-08 19:38:37.072 | INFO     | app.services.meta_knowledge_sevices:build:199 - 加载配置文件成功
+2026-04-08 19:38:38.519 | INFO     | app.services.meta_knowledge_sevices:build:205 - 保存字段信息到索引成功
+2026-04-08 19:38:57.560 | INFO     | app.services.meta_knowledge_sevices:build:209 - 为字段信息简历向量索引
+2026-04-08 19:38:58.336 | INFO     | app.services.meta_knowledge_sevices:build:213 - 为指定的维度字段取值建立全文索引成功
+2026-04-08 19:38:58.370 | INFO     | app.services.meta_knowledge_sevices:build:219 - 保存指标信息到数据库成功
+2026-04-08 19:39:00.326 | INFO     | app.services.meta_knowledge_sevices:build:223 - 为指标信息建立向量索引成功
+2026-04-09 23:25:31.202 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:39 - 抽取关键字：['华北地区', '统计华北地区销售总额', '统计', '销售总额']
+2026-04-09 23:25:42.330 | INFO     | app.agent.nodes.recall_value:recall_value:44 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-10 11:06:21.377 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:39 - 抽取关键字：['华南地区', '销售总额', '统计华南地区销售总额', '统计']
+2026-04-10 11:06:37.607 | ERROR    | app.agent.nodes.recall_value:recall_value:49 - 召回字段取值失败：Connection timed out

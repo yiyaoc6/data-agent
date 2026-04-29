@@ -1,0 +1,73 @@
+2026-04-08 19:39:47.063 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['销售总额', '统计华北地区的销售总额', '统计', '华北地区']
+2026-04-08 19:45:37.562 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计华北地区的销售总额', '统计', '华北地区', '销售总额']
+2026-04-08 19:47:01.687 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计', '销售总额', '华北地区', '统计华北地区的销售总额']
+2026-04-08 19:55:16.121 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计', '华北地区', '统计华北地区的销售总额', '销售总额']
+2026-04-08 19:56:54.681 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['华北地区', '销售总额', '统计华北地区的销售总额', '统计']
+2026-04-08 20:01:18.179 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['华北地区', '统计', '销售总额', '统计华北地区的销售总额']
+2026-04-08 20:05:15.361 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计', '华北地区', '统计华北地区的销售总额', '销售总额']
+2026-04-08 20:05:22.943 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到字段信息：['GMV', 'AOV']
+2026-04-08 20:05:23.738 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province']
+2026-04-09 15:03:40.330 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计华北地区的销售总额', '华北地区', '销售总额', '统计']
+2026-04-09 15:07:11.967 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['华北地区', '统计', '统计华北地区的销售总额', '销售总额']
+2026-04-09 15:08:51.130 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['销售总额', '统计华北地区的销售总额', '华北地区', '统计']
+2026-04-09 15:17:00.444 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:37 - 抽取关键字：['统计', '统计华北地区的销售总额', '销售总额', '华北地区']
+2026-04-09 15:17:06.577 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 15:17:09.148 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id']
+2026-04-09 15:17:09.811 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:15:41.734 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['销售总额', '统计华北地区的销售总额', '华北地区', '统计']
+2026-04-09 19:15:57.633 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:20:03.402 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['统计', '销售总额', '统计华北地区的销售总额', '华北地区']
+2026-04-09 19:20:11.439 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:21:38.026 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:21:38.326 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id', 'fact_order.order_amount']
+2026-04-09 19:21:42.329 | INFO     | app.agent.nodes.filter_metric:filter_metric:33 - 过滤后的指标信息：['GMV']
+2026-04-09 19:21:43.400 | INFO     | app.agent.nodes.filter_table:filter_table:37 - 过滤后的表格信息：['fact_order', 'dim_region']
+2026-04-09 19:21:43.601 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:31 - 数据库信息：{'dialect': 'mysql', 'version': '8.0.45'}
+2026-04-09 19:21:43.601 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:32 - 日期信息：{'date': '2026-04-09', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-09 19:53:20.450 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['统计', '销售总额', '华北地区', '统计华北地区的销售总额']
+2026-04-09 19:53:28.333 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:53:29.754 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id']
+2026-04-09 19:53:30.787 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:53:34.610 | INFO     | app.agent.nodes.filter_metric:filter_metric:33 - 过滤后的指标信息：['GMV']
+2026-04-09 19:53:35.314 | INFO     | app.agent.nodes.filter_table:filter_table:37 - 过滤后的表格信息：['fact_order', 'dim_region']
+2026-04-09 19:53:35.398 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:31 - 数据库信息：{'dialect': 'mysql', 'version': '8.0.45'}
+2026-04-09 19:53:35.399 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:32 - 日期信息：{'date': '2026-04-09', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-09 19:56:37.861 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['销售总额', '统计华北地区的销售总额', '华北地区', '统计']
+2026-04-09 19:56:43.597 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:56:44.668 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id']
+2026-04-09 19:56:45.908 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:56:49.193 | INFO     | app.agent.nodes.filter_table:filter_table:37 - 过滤后的表格信息：['fact_order', 'dim_region']
+2026-04-09 19:56:54.642 | INFO     | app.agent.nodes.filter_metric:filter_metric:33 - 过滤后的指标信息：['GMV']
+2026-04-09 19:56:54.725 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:31 - 数据库信息：{'dialect': 'mysql', 'version': '8.0.45'}
+2026-04-09 19:56:54.725 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:32 - 日期信息：{'date': '2026-04-09', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-09 19:56:58.089 | INFO     | app.agent.nodes.generate_sql:generate_sql:41 - 生成的SQL：SELECT SUM(f.order_amount) AS gmv
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+WHERE r.region_name = '华北';
+2026-04-09 19:57:54.607 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['销售总额', '华北地区', '统计', '统计华北地区的销售总额']
+2026-04-09 19:57:59.640 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:58:01.996 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_quantity', 'fact_order.order_amount', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id']
+2026-04-09 19:58:03.196 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:58:06.758 | INFO     | app.agent.nodes.filter_metric:filter_metric:33 - 过滤后的指标信息：['GMV']
+2026-04-09 19:58:08.398 | INFO     | app.agent.nodes.filter_table:filter_table:37 - 过滤后的表格信息：['fact_order', 'dim_region']
+2026-04-09 19:58:08.444 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:31 - 数据库信息：{'dialect': 'mysql', 'version': '8.0.45'}
+2026-04-09 19:58:08.444 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:32 - 日期信息：{'date': '2026-04-09', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-09 19:58:11.787 | INFO     | app.agent.nodes.generate_sql:generate_sql:41 - 生成的SQL：SELECT SUM(f.order_amount) AS gmv
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+WHERE r.region_name = '华北';
+2026-04-09 19:58:12.036 | INFO     | app.agent.nodes.validate:validate:20 - SQL语法正确
+2026-04-09 19:58:47.204 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字：['华北地区', '统计华北地区的销售总额', '销售总额', '统计']
+2026-04-09 19:58:53.219 | INFO     | app.agent.nodes.recall_value:recall_value:41 - 检索到字段取值：['dim_region.region_name.华北']
+2026-04-09 19:58:55.132 | INFO     | app.agent.nodes.recall_column:recall_column:45 - 检索到字段信息：['fact_order.order_amount', 'dim_region.region_name', 'fact_order.order_quantity', 'dim_region.province', 'dim_region.country', 'fact_order.region_id', 'dim_region.region_id', 'dim_date.year', 'dim_date.month', 'dim_date.date_id', 'fact_order.date_id']
+2026-04-09 19:58:55.797 | INFO     | app.agent.nodes.recall_metric:recall_metric:47 - 检索到指标信息：['GMV', 'AOV']
+2026-04-09 19:58:58.683 | INFO     | app.agent.nodes.filter_metric:filter_metric:33 - 过滤后的指标信息：['GMV']
+2026-04-09 19:58:59.583 | INFO     | app.agent.nodes.filter_table:filter_table:37 - 过滤后的表格信息：['fact_order', 'dim_region']
+2026-04-09 19:58:59.611 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:31 - 数据库信息：{'dialect': 'mysql', 'version': '8.0.45'}
+2026-04-09 19:58:59.611 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:32 - 日期信息：{'date': '2026-04-09', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-09 19:59:05.289 | INFO     | app.agent.nodes.generate_sql:generate_sql:41 - 生成的SQL：SELECT SUM(f.order_amount) AS gmv
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+WHERE r.region_name = '华北';
+2026-04-09 19:59:05.355 | INFO     | app.agent.nodes.validate:validate:20 - SQL语法正确
+2026-04-09 19:59:05.488 | INFO     | app.agent.nodes.run_sql:run_sql:22 - SQL执行结果：[{'gmv': 41099.5}]
